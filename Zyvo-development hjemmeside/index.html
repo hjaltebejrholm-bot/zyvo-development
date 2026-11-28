@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zyvo Development – Hjemmesider, webapps og webshops</title>
+  <meta name="description" content="Zyvo Development bygger hurtige, moderne hjemmesider, webapps og webshops, der er skræddersyet til din forretning.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <meta name="theme-color" content="#07050d">
+  <meta property="og:title" content="Zyvo Development">
+  <meta property="og:description" content="Hurtige, moderne hjemmesider, webapps og webshops, der er skræddersyet til din forretning.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:type" content="website">
+</head>
+<body>
+
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="logo" aria-label="Zyvo Development – til toppen">
+        <img class="logo__mark" src="assets/logo-mark.png" alt="" width="58" height="36">
+        <span class="logo__text">ZYVO<span>Development</span></span>
+      </a>
+
+      <nav class="nav__links" id="nav-links" aria-label="Hovedmenu">
+        <a href="#ydelser">Ydelser</a>
+        <a href="#proces">Proces</a>
+        <a href="#hvorfor">Hvorfor Zyvo</a>
+        <a href="#kontakt" class="btn btn--small">Kontakt os</a>
+      </nav>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Åbn menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__text">
+        <p class="eyebrow reveal">Webudvikling · Design · Drift</p>
+        <h1 class="hero__title reveal">
+          Vi bygger digitale løsninger, der <span class="highlight">rykker</span> din forretning.
+        </h1>
+        <p class="hero__lead reveal">
+          Zyvo Development designer og udvikler hurtige, moderne hjemmesider, webapps og webshops.
+          De er skræddersyet til dine kunder og bygget til at vokse med dig.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#kontakt" class="btn">Start et projekt</a>
+          <a href="#ydelser" class="btn btn--ghost">Se hvad vi laver →</a>
+        </div>
+        </div>
+
+        <div class="hero__logo reveal">
+          <img src="assets/logo.jpg" alt="Zyvo Development logo" width="800" height="800">
+        </div>
+      </div>
+    </section>
+
+    <!-- YDELSER -->
+    <section class="section" id="ydelser">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Ydelser</p>
+          <h2>Alt hvad du behøver online, samlet ét sted.</h2>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg>
+            </div>
+            <h3>Hjemmesider</h3>
+            <p>Professionelle og lynhurtige hjemmesider med fokus på design, SEO og konvertering. Du kan selv redigere indholdet.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg>
+            </div>
+            <h3>Webapps &amp; systemer</h3>
+            <p>Skræddersyede webapplikationer, kundeportaler og interne værktøjer, der automatiserer jeres arbejdsgange.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 4h2l2.5 11h11L21 8H7"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg>
+            </div>
+            <h3>Webshops</h3>
+            <p>Brugervenlige webshops med betaling, lagerstyring og integrationer, så du kan sælge mere med mindre besvær.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>Drift &amp; vedligehold</h3>
+            <p>Hosting, opdateringer, backup og sikkerhed. Vi holder din løsning kørende, så du kan fokusere på forretningen.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCES -->
+    <section class="section section--alt" id="proces">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Proces</p>
+          <h2>Fra idé til lancering på fire skridt.</h2>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Afklaring</h3>
+            <p>Vi tager en uforpligtende snak om dine mål, din målgruppe og dit budget.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Design</h3>
+            <p>Vi skitserer og designer løsningen, og du giver feedback undervejs.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Udvikling</h3>
+            <p>Vi bygger løsningen med moderne teknologi og tester den grundigt på alle enheder.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3>Lancering</h3>
+            <p>Vi går live og bliver ved din side med support og videreudvikling.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- HVORFOR -->
+    <section class="section" id="hvorfor">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Hvorfor Zyvo</p>
+          <h2>Kode af høj kvalitet. Mennesker, der lytter.</h2>
+          <p class="muted">
+            Vi er et lille og dedikeret team. Du taler direkte med dem, der bygger din løsning,
+            uden mellemled, uden fagsnak og uden skjulte omkostninger.
+          </p>
+          <a href="#kontakt" class="btn">Book en gratis snak</a>
+        </div>
+
+        <ul class="features">
+          <li class="feature reveal">
+            <h3>⚡ Hurtigt &amp; optimeret</h3>
+            <p>Vi bygger med fokus på hastighed og Core Web Vitals. Det giver bedre placering på Google og gladere besøgende.</p>
+          </li>
+          <li class="feature reveal">
+            <h3>📱 Mobilen først</h3>
+            <p>Alt designes, så det ser skarpt ud og virker perfekt på telefon, tablet og computer.</p>
+          </li>
+          <li class="feature reveal">
+            <h3>🤝 Fast pris &amp; klar dialog</h3>
+            <p>Du får et tydeligt tilbud og en fast kontaktperson gennem hele forløbet.</p>
+          </li>
+          <li class="feature reveal">
+            <h3>🔒 Sikkert &amp; skalerbart</h3>
+            <p>Løsninger bygget på solide fundamenter, klar til at vokse, når din forretning gør.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA / KONTAKT -->
+    <section class="section section--contact" id="kontakt">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Kontakt</p>
+          <h2>Har du et projekt i tankerne?</h2>
+          <p class="muted">
+            Fortæl os lidt om din idé, så vender vi tilbage inden for én hverdag med et bud på, hvordan vi kan hjælpe.
+          </p>
+          <ul class="contact-info">
+            <li><span>E-mail</span><a href="mailto:kontakt@zyvo-development.dk">kontakt@zyvo-development.dk</a></li>
+            <li><span>Telefon</span><a href="tel:+4500000000">+45 00 00 00 00</a></li>
+            <li><span>Lokation</span>Danmark</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="contact-form" novalidate>
+          <div class="form__row">
+            <label for="navn">Navn</label>
+            <input id="navn" name="navn" type="text" autocomplete="name" required>
+          </div>
+          <div class="form__row">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="form__row">
+            <label for="type">Hvad drejer det sig om?</label>
+            <select id="type" name="type">
+              <option>Hjemmeside</option>
+              <option>Webapp / system</option>
+              <option>Webshop</option>
+              <option>Drift &amp; vedligehold</option>
+              <option>Andet</option>
+            </select>
+          </div>
+          <div class="form__row">
+            <label for="besked">Besked</label>
+            <textarea id="besked" name="besked" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--full">Send besked</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo" aria-label="Zyvo Development – til toppen">
+        <img class="logo__mark" src="assets/logo-mark.png" alt="" width="58" height="36">
+        <span class="logo__text">ZYVO<span>Development</span></span>
+      </a>
+      <p>© <span id="year"></span> Zyvo Development. Alle rettigheder forbeholdes.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
